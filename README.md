@@ -7,7 +7,7 @@
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
+[![Portfolio CI/CD Pipeline](https://github.com/subratkumarmallick-9337/My-Portfolio/actions/workflows/deploy.yml/badge.svg)](https://github.com/subratkumarmallick-9337/My-Portfolio/actions/workflows/deploy.yml)
 ---
 
 ## 📖 Project Overview
