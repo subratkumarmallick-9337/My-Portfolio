@@ -13,12 +13,12 @@ export default function ContactForm() {
     setStatus("");
 
     try {
-      await emailjs.sendForm(
-        "service_z73cs45",
-        "template_m0yq7he",
-        form,
-        "9hcYhdvN45hgAit3S"
-      );
+     await emailjs.sendForm(
+  "service_na3a0y8",
+  "template_m0yq7he",
+  form,
+  "9hcYhdvN45hgAit3S"
+);
 
       setStatus("Message sent successfully!");
       form.reset();
